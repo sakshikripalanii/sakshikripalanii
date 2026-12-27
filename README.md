@@ -37,4 +37,4 @@ My work at Repute Network lives in private repositories, so the projects below a
 
 I'm open to backend roles (Java, Spring Boot, Go).
 
-[Portfolio](https://sakshikripalanii.github.io) · [LinkedIn](https://www.linkedin.com/in/sakshi-kripalani-26a228214) · [Hashnode](https://hashnode.com/@SakshiKripalani) · sakshikripalani@gmail.com
+[Portfolio](https://sakshikripalanii.github.io) · [LinkedIn](https://www.linkedin.com/in/sakshi-kripalani-26a228214) · [Hashnode](https://hashnode.com/@SakshiKripalani) · [Email](mailto:sakshikripalani@gmail.com)
