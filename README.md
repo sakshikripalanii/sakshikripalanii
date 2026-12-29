@@ -23,6 +23,7 @@ My work at Repute Network lives in private repositories, so the projects below a
 - [Designing an Append-Only Consent Ledger in Go](https://code-and-compliance.hashnode.dev/designing-an-append-only-consent-ledger-in-go)
 - [Content Blindness: Routing Personal Data You Cannot Read](https://code-and-compliance.hashnode.dev/content-blindness-dpdp-consent-manager-encryption)
 - [Building a Consent Manager under India's DPDP Rules](https://code-and-compliance.hashnode.dev/building-consent-manager-dpdp-developers-guide)
+- [Consent APIs: Request, Approve, Withdraw (and the Routed Flow)](https://code-and-compliance.hashnode.dev/consent-apis-idempotency-state-machine-outbox).
 
 ## Tech
 
